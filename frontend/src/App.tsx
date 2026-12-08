@@ -7,7 +7,7 @@ function App() {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await fetch("/api/hello");
+        const response = await fetch("/api/handler");
 
         if (!response.ok) {
           throw new Error("API request failed");
